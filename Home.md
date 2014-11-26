@@ -6,5 +6,5 @@ Project information:
 
 For more information see:
 * [How to build from source](https://github.com/libyal/libfmapi/wiki/Building)
-* [Downloads](https://googledrive.com/host/0B3fBvzttpiiSRlR1QkU5Vk43ZWs/)
+* [Downloads](https://github.com/libyal/libfmapi/releases)
 
